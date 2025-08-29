@@ -1,0 +1,50 @@
+src/
+ ├── app/                        # App Router entry (routes live here)
+ │    ├── layout.tsx             # Root layout (nav, footer, theme providers, etc.)
+ │    ├── globals.css            # Global styles (resets, typography, variables)
+ │    ├── page.tsx               # Home page
+ │    ├── page.module.css        # Styles scoped to Home
+ │    ├── about/                 # Route: /about
+ │    │    ├── page.tsx
+ │    │    └── page.module.css
+ │    ├── dashboard/             # Route: /dashboard
+ │    │    ├── layout.tsx        # Nested layout for dashboard pages
+ │    │    ├── page.tsx          # Default /dashboard page
+ │    │    ├── settings/
+ │    │    │    └── page.tsx     # Nested route: /dashboard/settings
+ │    │    └── users/
+ │    │         └── page.tsx     # Nested route: /dashboard/users
+ │    └── api/                   # (Optional) API routes if needed
+ │
+ ├── components/                 # Reusable UI components
+ │    ├── ui/                    # Atomic UI components (Button, Input, Card)
+ │    ├── layout/                # Layout-specific components (Header, Footer, Sidebar)
+ │    └── common/                # Shared utilities (Modal, Dialog, Table)
+ │
+ ├── hooks/                      # Custom React hooks
+ │    └── useAuth.ts
+ │
+ ├── lib/                        # Utilities, configs, API clients
+ │    ├── axios.ts               # Example: Axios instance
+ │    ├── auth.ts                # Example: Auth helpers (JWT, cookies)
+ │    └── constants.ts           # Reusable constants
+ │
+ ├── services/                   # Business logic (API calls, external services)
+ │    ├── userService.ts
+ │    └── productService.ts
+ │
+ ├── store/                      # State management (Zustand, Redux, etc.)
+ │    └── userStore.ts
+ │
+ ├── types/                      # TypeScript types/interfaces
+ │    └── user.d.ts
+ │
+ ├── styles/                     # Global styling
+ │    ├── variables.css          # CSS variables / Tailwind overrides
+ │    └── theme.css              # Theme configs
+ │
+ ├── utils/                      # Small helper functions
+ │    ├── formatDate.ts
+ │    └── validateEmail.ts
+ │
+ └── middleware.ts               # Next.js middleware (auth, redirects, etc.)
